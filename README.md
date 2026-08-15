@@ -1,7 +1,11 @@
+
+
 #### bardiademon
 
 ## Bardia IDM
 ### bardia Internet download manager
+
+Requires Java 16.
 
 
 ### Screenshots
